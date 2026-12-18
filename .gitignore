@@ -1,0 +1,4 @@
+HANDOFF.md
+*.raw
+*.flac
+__pycache__/
